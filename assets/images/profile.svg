@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Amin Dehnavi Avatar">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141824"/>
+      <stop offset="100%" stop-color="#1e2436"/>
+    </linearGradient>
+    <linearGradient id="fgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b7cfa"/>
+      <stop offset="100%" stop-color="#ff6b4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" rx="28" fill="url(#bgGrad)"/>
+  <circle cx="80" cy="62" r="24" fill="url(#fgGrad)"/>
+  <path d="M34 142c6-30 23-44 46-44s40 14 46 44" fill="url(#fgGrad)"/>
+  <text x="80" y="136" text-anchor="middle" font-family="monospace" font-weight="700" font-size="13" fill="#ffffff" opacity="0.9">AD</text>
+</svg>

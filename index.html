@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>امین دهنوی | سازنده دنیای دیجیتال</title>
+  <meta name="description" content="امین دهنوی — سازنده دیجیتال و معمار محصولات وب فول‌استک، اپلیکیشن و هوش مصنوعی." />
+  <meta name="theme-color" content="#050507" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050507'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%233b82f6'%3EAD%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css?v=10" />
+</head>
+<body>
+  <!-- Full-Page Minimal Code Background -->
+  <div class="code-universe" aria-hidden="true">
+    <div class="floating-code-layer" id="floatingCodeLayer"></div>
+    <div class="ambient-glow-spot"></div>
+  </div>
+
+  <!-- Floating Header with Dark/Light & Language Controls -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-badge">AD</span>
+        <span class="brand-info">
+          <strong data-i18n="brand.name">امین دهنوی</strong>
+          <small data-i18n="brand.tag">Digital Builder</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#hero" class="nav-link active" data-section-link="hero" data-i18n="nav.home">شروع</a>
+        <a href="#about" class="nav-link" data-section-link="about" data-i18n="nav.about">درباره من</a>
+        <a href="#services" class="nav-link" data-section-link="services" data-i18n="nav.services">خدمات</a>
+        <a href="#projects" class="nav-link" data-section-link="projects" data-i18n="nav.projects">پروژه‌ها</a>
+        <a href="#experience" class="nav-link" data-section-link="experience" data-i18n="nav.experience">مسیر و مهارت‌ها</a>
+        <a href="#contact" class="nav-link" data-section-link="contact" data-i18n="nav.contact">تماس</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="pill-btn cmd-trigger" id="cmdTrigger" aria-label="Command Palette (Ctrl+K)" title="Ctrl + K">
+          <span class="mono">⌘K</span>
+        </button>
+
+        <button type="button" class="pill-btn" id="langToggle" aria-label="Switch Language">
+          <span class="mono" id="langLabel">EN</span>
+        </button>
+
+        <button type="button" class="pill-btn theme-btn" id="themeToggle" aria-label="Toggle Dark or Light Mode">
+          <svg class="sun-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+          <svg class="moon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-text" data-i18n="nav.themeLight">روشن</span>
+        </button>
+
+        <button type="button" class="pill-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-panel">
+      <a href="#hero" data-i18n="nav.home">شروع</a>
+      <a href="#about" data-i18n="nav.about">درباره من</a>
+      <a href="#services" data-i18n="nav.services">خدمات</a>
+      <a href="#projects" data-i18n="nav.projects">پروژه‌ها</a>
+      <a href="#experience" data-i18n="nav.experience">مسیر و مهارت‌ها</a>
+      <a href="#contact" data-i18n="nav.contact">تماس</a>
+    </div>
+  </div>
+
+  <main id="pageMain">
+    <!-- =====================================================
+         SECTION 1: FULL-SCREEN HERO WITH TINY FLYING ICONS
+         ===================================================== -->
+    <section class="hero-section" id="hero">
+      <!-- Tiny Flying Skill Icons Field -->
+      <div class="micro-fly-field" id="microFlyField" aria-hidden="true"></div>
+
+      <div class="container hero-stage" id="heroStage">
+        <div class="hero-eyebrow" data-i18n="hero.eyebrow">
+          خلاقیت در کد • تجربه کاربری مدرن
+        </div>
+
+        <h1 class="hero-headline" id="heroHeadline">
+          <span class="headline-typed" id="heroTypedText" aria-label="سازنده دنیای دیجیتال"></span><span class="type-cursor" id="typeCursor" aria-hidden="true">|</span>
+        </h1>
+
+        <p class="hero-name-line" id="heroNameLine">
+          <span class="name-reveal" data-i18n="hero.name">امین دهنوی</span>
+        </p>
+
+        <p class="hero-sub" data-i18n="hero.subtitle">
+          سازنده دیجیتال • طراحی و توسعه فول‌استک وب، اپلیکیشن و ادغام هوش مصنوعی
+        </p>
+
+        <div class="hero-cta-wrap">
+          <a href="#about" class="cta-primary" id="heroExploreBtn">
+            <span data-i18n="hero.cta">آشنایی بیشتر با من</span>
+            <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 5v14M5 12l7 7 7-7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Animated Scroll Cue -->
+      <a href="#about" class="scroll-cue" id="scrollCue" aria-label="Scroll to About section">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span class="scroll-label" data-i18n="hero.scroll">اسکرول کنید</span>
+      </a>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2: TRENDY & ENGAGING ABOUT ME SECTION
+         ===================================================== -->
+    <section class="about-section" id="about">
+      <div class="container about-shell">
+        <div class="about-header reveal-item">
+          <span class="section-pill" data-i18n="about.badge">درباره من</span>
+          <h2 class="about-title" data-i18n="about.heading">
+            ایده‌ها را به تجربه‌های <span class="title-highlight">زنده و هوشمند</span> تبدیل می‌کنم
+          </h2>
+        </div>
+
+        <div class="about-bento-modern">
+          <!-- Interactive Story & Highlights Card -->
+          <div class="about-story-card reveal-item">
+            <p class="story-lead" data-i18n="about.lead">
+              من <mark class="hl-soft">امین دهنوی</mark> هستم؛ یک <strong>سازنده دیجیتال</strong> که محصولات وب و اپلیکیشن را به‌صورت <strong>فول‌استک</strong> — از معماری رابط کاربری مدرن با React و Next.js تا منطق سرور، دیتابیس و ادغام هوش مصنوعی (LLM) — خلق می‌کنم.
+            </p>
+            <p class="story-body" data-i18n="about.body">
+              از سامانه‌های بزرگ سازمانی و فروشگاهی تا اپلیکیشن‌های موبایل با Capacitor، PWA و Flutter — همیشه روی کیفیت کد، ظرافت انیمیشن، کار تیمی دقیق و تحویل به‌موقع پروژه‌ها وسواس دارم.
+            </p>
+
+            <!-- Interactive Pillar Switcher -->
+            <div class="focus-switcher" role="tablist" aria-label="Core Strengths">
+              <div class="focus-tabs" id="focusTabs"></div>
+              <div class="focus-panel" id="focusPanel"></div>
+            </div>
+          </div>
+
+          <!-- 3D Tilt Profile & Trendy Metrics Column -->
+          <div class="about-visual-col reveal-item">
+            <div class="tilt-card" id="profileTiltCard">
+              <div class="tilt-card-shine"></div>
+              <div class="tilt-top">
+                <div class="avatar-wrap">
+                  <img src="assets/images/profile.jpg?v=4" alt="امین دهنوی - Amin Dehnavi" class="avatar-pic" />
+                  <span class="live-dot" title="Available"></span>
+                </div>
+                <div class="tilt-identity">
+                  <h3 data-i18n="about.cardName">امین دهنوی</h3>
+                  <span class="mono role-chip" data-i18n="about.cardRole">سازنده دیجیتال • Full-Stack</span>
+                  <span class="loc-line">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span data-i18n="about.location">نیشابور، خراسان رضوی</span>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Animated Metrics Row -->
+              <div class="metrics-strip">
+                <div class="metric-box">
+                  <strong class="counter" data-target="3" data-suffix="+">0</strong>
+                  <span data-i18n="about.statExp">سال تجربه عملی</span>
+                </div>
+                <div class="metric-box">
+                  <strong class="counter" data-target="6" data-suffix="+">0</strong>
+                  <span data-i18n="about.statProj">پروژه شاخص</span>
+                </div>
+                <div class="metric-box">
+                  <strong>1st / 3rd</strong>
+                  <span data-i18n="about.statAward">نیشابور و استان</span>
+                </div>
+              </div>
+
+              <!-- Award & Academic Snapshot -->
+              <div class="award-strip">
+                <div class="award-icon">★</div>
+                <div>
+                  <strong data-i18n="about.awardTitle">برگزیده جشنواره امید فردا</strong>
+                  <p data-i18n="about.awardDesc">رتبه اول نیشابور و سوم استان خراسان رضوی با اپلیکیشن مدیریت مالی (Flutter)</p>
+                </div>
+              </div>
+
+              <div class="edu-mini-strip">
+                <span data-i18n="about.edu1">کارشناسی IT (علمی کاربردی نیشابور)</span>
+                <span class="sep">•</span>
+                <span data-i18n="about.edu2">کاردانی نرم‌افزار (منتظری مشهد)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3: SERVICES — INTERACTIVE ARCHITECTURE BUILDER
+         ===================================================== -->
+    <section class="services-section" id="services">
+      <div class="container services-shell">
+        <div class="services-header reveal-item">
+          <span class="section-pill" data-i18n="services.badge">خدمات و معماری</span>
+          <h2 class="services-title" data-i18n="services.heading">
+            چطور ایده شما را <span class="title-highlight">مهندسی و پیاده‌سازی</span> می‌کنم؟
+          </h2>
+          <p class="services-sub" data-i18n="services.sub">
+            یکی از خدمات زیر را انتخاب کنید تا نقشه معماری زنده، لایه‌های فنی و خروجی آن را ببینید.
+          </p>
+        </div>
+
+        <div class="arch-builder reveal-item">
+          <!-- Service Selector List -->
+          <div class="arch-selector" id="archSelector" role="tablist" aria-label="Services"></div>
+
+          <!-- Live Architecture Blueprint Canvas -->
+          <div class="arch-canvas" id="archCanvas" role="tabpanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 4: FEATURED PROJECTS — INTERACTIVE SPOTLIGHT
+         ===================================================== -->
+    <section class="projects-section" id="projects">
+      <div class="container projects-shell">
+        <div class="projects-header-row reveal-item">
+          <div class="projects-header">
+            <span class="section-pill" data-i18n="projects.badge">پروژه‌های شاخص</span>
+            <h2 class="projects-title" data-i18n="projects.heading">
+              محصولاتی که در <span class="title-highlight">دنیای واقعی</span> اجرا شده‌اند
+            </h2>
+            <p class="projects-sub" data-i18n="projects.sub">
+              روی هر پروژه قرار بگیرید یا کلیک کنید تا پیش‌نمایش و جزئیات فنی آن را ببینید.
+            </p>
+          </div>
+
+          <div class="proj-filters" id="projFilters" role="tablist" aria-label="Project Categories"></div>
+        </div>
+
+        <div class="spotlight-stage reveal-item">
+          <div class="proj-list" id="projSelector" role="tablist" aria-label="Projects"></div>
+          <div class="proj-monitor" id="projMonitor" role="tabpanel" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 5: FULL-STACK LAYERS & SCROLL-DRAWN JOURNEY
+         ===================================================== -->
+    <section class="experience-section" id="experience">
+      <div class="container experience-shell">
+        <div class="experience-header reveal-item">
+          <span class="section-pill" data-i18n="exp.badge">مهارت‌ها و مسیر حرفه‌ای</span>
+          <h2 class="experience-title" data-i18n="exp.heading">
+            اکوسیستم فنی و <span class="title-highlight">مسیر رشد</span> من
+          </h2>
+          <p class="experience-sub" data-i18n="exp.sub">
+            لایه‌های تکنولوژی از رابط کاربری تا فول‌استک و هوش مصنوعی، همراه با سوابق کاری و تحصیلی.
+          </p>
+        </div>
+
+        <!-- Part A: Interactive Full-Stack Layers -->
+        <div class="stack-layers-grid reveal-item" id="stackLayers"></div>
+
+        <!-- Part B: Scroll-Drawn Journey Timeline + Education/Certificates -->
+        <div class="journey-layout reveal-item">
+          <div class="journey-timeline-wrap" id="journeyWrap">
+            <div class="journey-rail" aria-hidden="true">
+              <div class="journey-rail-fill" id="journeyRailFill"></div>
+            </div>
+            <div class="journey-list" id="journeyList"></div>
+          </div>
+
+          <aside class="journey-aside">
+            <div class="aside-card">
+              <div class="aside-card-head">
+                <span class="mono aside-code">EDUCATION</span>
+                <h3 data-i18n="exp.eduTitle">تحصیلات آکادمیک</h3>
+              </div>
+              <div class="aside-items" id="eduItems"></div>
+            </div>
+
+            <div class="aside-card">
+              <div class="aside-card-head">
+                <span class="mono aside-code">CERTIFICATES</span>
+                <h3 data-i18n="exp.certTitle">دوره‌ها و گواهینامه‌ها</h3>
+              </div>
+              <div class="aside-items" id="certItems"></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 6: CONTACT & INTERACTIVE PROJECT BRIEF
+         ===================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-shell">
+        <div class="contact-header reveal-item">
+          <span class="section-pill" data-i18n="contact.badge">شروع همکاری</span>
+          <h2 class="contact-title" data-i18n="contact.heading">
+            بیایید پروژه بعدی را <span class="title-highlight">با هم بسازیم</span>
+          </h2>
+          <p class="contact-sub" data-i18n="contact.sub">
+            برای سفارش وب‌سایت فول‌استک، اپلیکیشن، هوش مصنوعی یا تولید محتوای تصویری و ویدیویی پیام بگذارید.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal-item">
+          <!-- Direct Channels & Quick Copy -->
+          <div class="contact-channels" id="contactChannels"></div>
+
+          <!-- Interactive Project Brief Form -->
+          <form class="brief-form" id="contactForm" novalidate>
+            <div class="brief-row">
+              <div class="brief-field">
+                <label for="senderName" data-i18n="contact.nameLabel">نام شما</label>
+                <input type="text" id="senderName" name="name" required data-i18n-placeholder="contact.namePh" placeholder="مثلاً: علی رضایی" />
+              </div>
+              <div class="brief-field">
+                <label for="senderContact" data-i18n="contact.infoLabel">ایمیل یا شماره تماس</label>
+                <input type="text" id="senderContact" name="contact" required data-i18n-placeholder="contact.infoPh" placeholder="name@example.com / 09..." />
+              </div>
+            </div>
+
+            <div class="brief-field">
+              <label for="serviceSelect" data-i18n="contact.serviceLabel">خدمت مورد نظر</label>
+              <select id="serviceSelect" name="service"></select>
+            </div>
+
+            <div class="brief-field">
+              <label for="senderMessage" data-i18n="contact.msgLabel">توضیحات پروژه یا پیام</label>
+              <textarea id="senderMessage" name="message" rows="4" required data-i18n-placeholder="contact.msgPh" placeholder="کوتاه درباره ایده، زمان‌بندی یا نیازتان بنویسید..."></textarea>
+            </div>
+
+            <div class="brief-actions">
+              <button type="submit" class="btn-blue">
+                <span data-i18n="contact.submit">ارسال درخواست</span>
+                <span class="mono" aria-hidden="true">→</span>
+              </button>
+              <a href="https://t.me/amindehnavi1384" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                <span data-i18n="contact.telegram">پیام سریع در تلگرام</span>
+                <span class="mono" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© ۱۴۰۵ امین دهنوی — سازنده دیجیتال</p>
+      <div class="footer-right">
+        <button type="button" class="footer-cmd-hint mono" id="footerCmdBtn">Ctrl + K</button>
+        <a href="#hero" class="footer-top" data-i18n="footer.top">بازگشت به بالا ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Command Palette (Ctrl + K) -->
+  <div class="cmd-backdrop" id="cmdModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Quick Command Palette">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <span class="mono cmd-prefix">&gt;_</span>
+        <input type="text" id="cmdInput" autocomplete="off" data-i18n-placeholder="cmd.placeholder" placeholder="جستجوی بخش، تغییر تم، کپی ایمیل..." />
+        <button type="button" class="cmd-esc mono" id="cmdClose">ESC</button>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <div class="toast-msg" id="toastMsg" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/data.js?v=10"></script>
+  <script src="assets/js/app.js?v=10"></script>
+</body>
+</html>
